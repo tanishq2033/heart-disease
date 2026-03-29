@@ -1,0 +1,11 @@
+\❤️ Heart Disease Prediction Web App
+
+This project is a machine learning-based web application designed to predict the risk of heart disease using user-provided health parameters such as age, cholesterol levels, blood pressure, and more.
+
+The model is trained on clinical data and uses preprocessing techniques like scaling to ensure accurate predictions. It is integrated into an interactive web interface built using Streamlit, allowing users to input their data and receive real-time predictions instantly.
+
+The goal of this project is to demonstrate the practical application of machine learning in healthcare, making predictive insights accessible through a simple and user-friendly interface.
+
+
+
+🔧 Tech Used: Python, Machine Learning, Streamlit, Scikit-learn  
